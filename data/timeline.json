@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-12-14",
+  "entries": [
+    {"framework": "eu_ai_act", "obligation": "Prohibited practices and AI literacy", "original": "2025-02-02", "current": "2025-02-02",
+     "note": "Unchanged date. The Digital Omnibus reworded the literacy duty and added two prohibited practices that apply from 2 December 2026."},
+    {"framework": "eu_ai_act", "obligation": "General purpose model obligations", "original": "2025-08-02", "current": "2025-08-02",
+     "note": "Unchanged."},
+    {"framework": "eu_ai_act", "obligation": "Transparency duties for new systems (Art. 50)", "original": "2026-08-02", "current": "2026-08-02",
+     "note": "Unchanged."},
+    {"framework": "eu_ai_act", "obligation": "Machine readable labelling for systems already on the market (Art. 50(2))", "original": "2026-08-02", "current": "2026-12-02",
+     "note": "Moved by Regulation 2026/1744."},
+    {"framework": "eu_ai_act", "obligation": "High risk obligations, stand alone Annex III systems (includes credit scoring)", "original": "2026-08-02", "current": "2027-12-02",
+     "note": "Moved by Regulation 2026/1744, in force 27 July 2026."},
+    {"framework": "eu_ai_act", "obligation": "High risk obligations, systems embedded in regulated products (Annex I)", "original": "2027-08-02", "current": "2028-08-02",
+     "note": "Moved by Regulation 2026/1744."},
+    {"framework": "colorado_ai_act", "obligation": "Colorado obligations for consequential decisions", "original": "2026-02-01", "current": "2027-01-01",
+     "note": "SB 24-205 was delayed to 30 June 2026, then repealed before it took effect. SB 26-189 replaces it with a narrower notice based regime. A federal lawsuit by xAI led the Attorney General to pause enforcement; check its status."},
+    {"framework": "osfi_e23", "obligation": "OSFI Guideline E-23 Model Risk Management", "original": "2027-05-01", "current": "2027-05-01",
+     "note": "Final guideline published September 2025. Unchanged."},
+    {"framework": "aida", "obligation": "Canada AIDA", "original": null, "current": null,
+     "note": "Died on the order paper in January 2025. No successor bill in force."}
+  ]
+}

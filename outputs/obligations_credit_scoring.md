@@ -6,7 +6,7 @@ Inputs: use case credit, data types personal, financial, decision impact high, r
 
 ## Frameworks in scope
 
-EU AI Act (Regulation 2024/1689) (law). Binding for providers and deployers placing AI systems on the EU market or whose outputs are used in the EU. Most obligations fall on high risk systems listed in Annex III, which includes creditworthiness assessment of natural persons.
+EU AI Act (Regulation 2024/1689) (law). Binding for providers and deployers placing AI systems on the EU market or whose outputs are used in the EU. Most obligations fall on high risk systems listed in Annex III, which includes creditworthiness assessment of natural persons. Regulation 2026/1744 (the Digital Omnibus on AI, in force 27 July 2026) moved the high risk obligations for Annex III systems from 2 August 2026 to 2 December 2027.
 
 Canada AIDA (Bill C-27, Part 3) (proposed law). The Artificial Intelligence and Data Act was introduced in 2022 as part of Bill C-27 and died on the order paper when Parliament was prorogued in January 2025. Included here because it shaped Canadian expectations and because a successor bill is widely expected. Treat all references as the last published draft and companion document.
 

@@ -4,7 +4,7 @@
       "name": "EU AI Act (Regulation 2024/1689)",
       "type": "law",
       "regions": ["eu"],
-      "note": "Binding for providers and deployers placing AI systems on the EU market or whose outputs are used in the EU. Most obligations fall on high risk systems listed in Annex III, which includes creditworthiness assessment of natural persons."
+      "note": "Binding for providers and deployers placing AI systems on the EU market or whose outputs are used in the EU. Most obligations fall on high risk systems listed in Annex III, which includes creditworthiness assessment of natural persons. Regulation 2026/1744 (the Digital Omnibus on AI, in force 27 July 2026) moved the high risk obligations for Annex III systems from 2 August 2026 to 2 December 2027."
     },
     "aida": {
       "name": "Canada AIDA (Bill C-27, Part 3)",
@@ -31,10 +31,10 @@
       "note": "Applies to federally regulated financial institutions in Canada from May 2027. Expands the 2017 version to cover all models including AI and machine learning, and introduces a model lifecycle with risk based intensity."
     },
     "colorado_ai_act": {
-      "name": "Colorado AI Act (SB 24-205)",
+      "name": "Colorado ADMT Act (SB 26-189)",
       "type": "law",
       "regions": ["us"],
-      "note": "Covers developers and deployers of high risk AI systems that make or are a substantial factor in consequential decisions, including lending and financial services. Effective date was pushed to June 30, 2026 by SB 25B 004."
+      "note": "Signed 14 May 2026 and effective 1 January 2027. Repeals and replaces the Colorado AI Act (SB 24-205), which never took effect. Covers developers and deployers of automated decision making technology used in consequential decisions. Built on notice, explanation and human review. The duty of care, impact assessments and risk management programme of the 2024 act are gone. Enforced by the Attorney General only."
     }
   },
   "themes": [
@@ -49,7 +49,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Map 1.1 to Map 1.5", "text": "Establish context, intended purpose and the level of risk the organisation is willing to tolerate."},
         "iso_42001": {"level": "required", "ref": "Clause 6.1.2 and A.5 AI system impact assessment", "text": "Run an AI risk assessment and an impact assessment proportionate to the system."},
         "osfi_e23": {"level": "required", "ref": "Section 2 model risk rating", "text": "Assign a model risk rating that drives the intensity of validation and monitoring."},
-        "colorado_ai_act": {"level": "required", "ref": "s. 6-1-1701(9) definition of high risk AI system", "text": "Determine if the system makes or is a substantial factor in a consequential decision."}
+        "colorado_ai_act": {"level": "required", "ref": "SB 26-189, definition of covered ADMT", "text": "Determine if the system is automated decision making technology used in a consequential decision in a covered domain."}
       }
     },
     {
@@ -63,7 +63,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Map 2.3, Measure 2.1, Measure 2.2", "text": "Document data provenance, representativeness and test set independence."},
         "iso_42001": {"level": "required", "ref": "A.7 data for AI systems", "text": "Controls on data acquisition, quality, provenance and preparation."},
         "osfi_e23": {"level": "required", "ref": "Section 3 model lifecycle: data", "text": "Data used in models must be fit for purpose, traceable and controlled; expectations scale with model risk."},
-        "colorado_ai_act": {"level": "recommended", "ref": "s. 6-1-1702(3) developer documentation on data", "text": "Developers must describe the data used to train the system and known limitations."}
+        "colorado_ai_act": {"level": "recommended", "ref": "SB 26-189, developer disclosures", "text": "Developers must disclose the categories of personal data used in training. There is no data quality standard."}
       }
     },
     {
@@ -77,7 +77,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Govern 1.4, Map 3.4, Measure 2.8", "text": "Document the system, its intended uses and evaluation methods; model cards and datasheets are named practices."},
         "iso_42001": {"level": "required", "ref": "Clause 7.5 and A.6.2.7 documentation", "text": "Maintain documented information on the AI system through its lifecycle."},
         "osfi_e23": {"level": "required", "ref": "Section 3 model development and documentation", "text": "Model documentation must allow an independent party to understand and replicate the model."},
-        "colorado_ai_act": {"level": "required", "ref": "s. 6-1-1702(2) and (3)", "text": "Developers must give deployers documentation on intended use, data, performance, limitations and known risks of algorithmic discrimination."}
+        "colorado_ai_act": {"level": "required", "ref": "SB 26-189, developer disclosures", "text": "Developers must document intended use, known harmful uses, risks and limitations, and notify deployers of material updates."}
       }
     },
     {
@@ -91,7 +91,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Govern 3.2, Manage 2.2", "text": "Define roles for human oversight and mechanisms to override or decommission."},
         "iso_42001": {"level": "required", "ref": "A.9.3 and B.9.3 responsible use, human oversight", "text": "Determine where human oversight is needed and how it is exercised."},
         "osfi_e23": {"level": "recommended", "ref": "Section 3 model use and ongoing management", "text": "Model users must understand model limits and have procedures for override when outputs are unreliable."},
-        "colorado_ai_act": {"level": "recommended", "ref": "s. 6-1-1703(4) right to appeal to human review", "text": "Consumers may appeal an adverse consequential decision for human review where technically feasible."}
+        "colorado_ai_act": {"level": "required", "ref": "SB 26-189, consumer rights", "text": "Consumers can ask for human review and reconsideration where commercially reasonable, by a trained person with authority to override. Developers must give deployers instructions for meaningful human oversight."}
       }
     },
     {
@@ -105,7 +105,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Measure 2.8, Measure 2.9", "text": "Transparency and explainability are listed trustworthiness characteristics to be measured."},
         "iso_42001": {"level": "required", "ref": "A.8 information for interested parties", "text": "Provide information on the AI system to users and affected parties."},
         "osfi_e23": {"level": "recommended", "ref": "Section 3 model use", "text": "Explainability expectations rise with model risk, but the guideline speaks to internal users rather than customers."},
-        "colorado_ai_act": {"level": "required", "ref": "s. 6-1-1703(3) and (4), s. 6-1-1704", "text": "Deployers must notify consumers before a consequential decision, give reasons for adverse decisions and disclose interaction with AI."}
+        "colorado_ai_act": {"level": "required", "ref": "SB 26-189, deployer notices", "text": "Deployers must give notice before covered ADMT is used in a consequential decision and a plain language explanation within 30 days of an adverse outcome."}
       }
     },
     {
@@ -119,7 +119,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Measure 2.11", "text": "Fairness and bias are evaluated and results documented."},
         "iso_42001": {"level": "recommended", "ref": "A.5.4 and B.5.4 impact assessment on individuals and groups", "text": "Assess impacts on individuals and groups including fairness."},
         "osfi_e23": {"level": "recommended", "ref": "Section 3 validation and Annex on AI/ML", "text": "Validation should test for unintended bias where models affect customers; expectations align with conduct obligations."},
-        "colorado_ai_act": {"level": "required", "ref": "s. 6-1-1703(2) impact assessment", "text": "Deployers must complete an impact assessment covering known or foreseeable risks of algorithmic discrimination."}
+        "colorado_ai_act": {"level": "not addressed", "ref": "", "text": "The duty of care against algorithmic discrimination and the impact assessment in SB 24-205 were removed."}
       }
     },
     {
@@ -133,7 +133,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Manage 4.1, Measure 3.1", "text": "Monitor deployed systems and track risks over time."},
         "iso_42001": {"level": "required", "ref": "Clause 9.1 and A.6.2.6 operation and monitoring", "text": "Monitor, measure and evaluate AI system performance in operation."},
         "osfi_e23": {"level": "required", "ref": "Section 3 model monitoring", "text": "Ongoing monitoring with thresholds and escalation, frequency set by model risk rating."},
-        "colorado_ai_act": {"level": "recommended", "ref": "s. 6-1-1703(2)(c) annual review of impact assessment", "text": "Impact assessments must be reviewed at least annually and after substantial modification."}
+        "colorado_ai_act": {"level": "not addressed", "ref": "", "text": "The annual review went with the impact assessment. No monitoring duty remains."}
       }
     },
     {
@@ -147,7 +147,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Manage 4.3, Govern 4.3", "text": "Processes for incident response and sharing incident information."},
         "iso_42001": {"level": "recommended", "ref": "Clause 10.2 and A.6.2.8 event logging", "text": "Treat AI incidents as nonconformities and keep event logs."},
         "osfi_e23": {"level": "recommended", "ref": "Section 4 governance and escalation", "text": "Escalate model failures internally; regulatory reporting flows through existing OSFI incident expectations."},
-        "colorado_ai_act": {"level": "required", "ref": "s. 6-1-1702(5) and s. 6-1-1703(7)", "text": "Developers and deployers must notify the Attorney General within 90 days of discovering algorithmic discrimination."}
+        "colorado_ai_act": {"level": "not addressed", "ref": "", "text": "The duty to notify the Attorney General of algorithmic discrimination was part of the repealed act and does not appear in summaries of the replacement."}
       }
     },
     {
@@ -161,7 +161,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Govern 6.1, Govern 6.2, Map 4.1", "text": "Policies for third party software, data and models, including contingency when they fail."},
         "iso_42001": {"level": "required", "ref": "A.10 third party and customer relationships", "text": "Allocate responsibilities with suppliers and ensure supplier processes meet the organisation's requirements."},
         "osfi_e23": {"level": "required", "ref": "Section 3 and link to Guideline B-10", "text": "Vendor and open source models are in scope; institutions remain accountable for validation and monitoring."},
-        "colorado_ai_act": {"level": "required", "ref": "s. 6-1-1702 developer duties to deployers", "text": "Developers must furnish deployers with the information needed for impact assessments."}
+        "colorado_ai_act": {"level": "required", "ref": "SB 26-189, developer disclosures", "text": "Developers must furnish deployers with documentation and oversight instructions and tell them about material updates."}
       }
     },
     {
@@ -175,7 +175,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Govern 1.5, Measure 2.1", "text": "Keep records of risk management decisions and evaluation results."},
         "iso_42001": {"level": "required", "ref": "Clause 7.5.3 and A.6.2.8", "text": "Control documented information and log events through operation."},
         "osfi_e23": {"level": "required", "ref": "Section 4 model inventory", "text": "Maintain an enterprise model inventory with status, rating and ownership."},
-        "colorado_ai_act": {"level": "required", "ref": "s. 6-1-1703(2)(e) retention", "text": "Retain impact assessments and records for at least three years after final deployment."}
+        "colorado_ai_act": {"level": "required", "ref": "SB 26-189, record retention", "text": "Developers and deployers keep records for at least three years."}
       }
     },
     {
@@ -189,7 +189,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "Govern 1.1 to Govern 2.2", "text": "Policies, roles and senior accountability for AI risk."},
         "iso_42001": {"level": "required", "ref": "Clause 5 leadership, A.3 internal organisation", "text": "Top management commitment, policy and defined roles."},
         "osfi_e23": {"level": "required", "ref": "Section 4 governance framework", "text": "Senior management owns the model risk framework; independent review function; clear model owner, developer, validator roles."},
-        "colorado_ai_act": {"level": "required", "ref": "s. 6-1-1703(1) risk management policy", "text": "Deployers must adopt a risk management policy and program; NIST AI RMF or ISO 42001 are named as reference frameworks."}
+        "colorado_ai_act": {"level": "not addressed", "ref": "", "text": "The risk management policy and programme required by SB 24-205 were removed."}
       }
     },
     {
@@ -203,7 +203,7 @@
         "nist_ai_rmf": {"level": "recommended", "ref": "NIST AI 600 1 Generative AI Profile", "text": "Actions for confabulation, information integrity, harmful content and data privacy specific to generative systems."},
         "iso_42001": {"level": "not addressed", "ref": "", "text": "No generative specific controls; general controls apply."},
         "osfi_e23": {"level": "recommended", "ref": "Annex on AI and machine learning models", "text": "Generative models are models; explainability and monitoring expectations are heightened where outputs are not deterministic."},
-        "colorado_ai_act": {"level": "recommended", "ref": "s. 6-1-1704 disclosure of AI interaction", "text": "Consumers must be told when they are interacting with an AI system."}
+        "colorado_ai_act": {"level": "not addressed", "ref": "", "text": "No duties specific to generative or general purpose models. Whether the AI interaction disclosure carries over was not confirmed."}
       }
     }
   ]

@@ -14,19 +14,19 @@ ISO/IEC 42001:2023 (certifiable standard). AI management system standard. Clause
 
 OSFI Guideline E-23 Model Risk Management (2025) (regulatory guideline). Applies to federally regulated financial institutions in Canada from May 2027. Expands the 2017 version to cover all models including AI and machine learning, and introduces a model lifecycle with risk based intensity.
 
-Colorado AI Act (SB 24-205) (law). Covers developers and deployers of high risk AI systems that make or are a substantial factor in consequential decisions, including lending and financial services. Effective date was pushed to June 30, 2026 by SB 25B 004.
+Colorado ADMT Act (SB 26-189) (law). Signed 14 May 2026 and effective 1 January 2027. Repeals and replaces the Colorado AI Act (SB 24-205), which never took effect. Covers developers and deployers of automated decision making technology used in consequential decisions. Built on notice, explanation and human review. The duty of care, impact assessments and risk management programme of the 2024 act are gone. Enforced by the Attorney General only.
 
 ## Coverage by theme
 
 | Theme | aida | colorado_ai_act | iso_42001 | nist_ai_rmf | osfi_e23 |
 |---|---|---|---|---|---|
-| Accountability and governance roles | recommended | required | required | recommended | required |
-| Bias and fairness testing | required | required | recommended | recommended | recommended |
+| Accountability and governance roles | recommended | no | required | recommended | required |
+| Bias and fairness testing | required | no | recommended | recommended | recommended |
 | Data governance and quality | required | recommended | required | recommended | required |
 | Technical documentation and model cards | required | required | required | recommended | required |
-| Human oversight | recommended | recommended | required | recommended | recommended |
-| Incident reporting | required | required | recommended | recommended | recommended |
-| Post deployment monitoring | required | recommended | required | recommended | required |
+| Human oversight | recommended | required | required | recommended | recommended |
+| Incident reporting | required | no | recommended | recommended | recommended |
+| Post deployment monitoring | required | no | required | recommended | required |
 | Record keeping and logging | required | required | required | recommended | required |
 | Risk classification and scoping | required | required | required | recommended | required |
 | Third party and vendor management | no | required | required | recommended | required |
@@ -44,7 +44,7 @@ ISO/IEC 42001:2023 (required, Clause 6.1.2 and A.5 AI system impact assessment):
 
 OSFI Guideline E-23 Model Risk Management (2025) (required, Section 2 model risk rating): Assign a model risk rating that drives the intensity of validation and monitoring.
 
-Colorado AI Act (SB 24-205) (required, s. 6-1-1701(9) definition of high risk AI system): Determine if the system makes or is a substantial factor in a consequential decision.
+Colorado ADMT Act (SB 26-189) (required, SB 26-189, definition of covered ADMT): Determine if the system is automated decision making technology used in a consequential decision in a covered domain.
 
 ### Data governance and quality
 
@@ -56,7 +56,7 @@ ISO/IEC 42001:2023 (required, A.7 data for AI systems): Controls on data acquisi
 
 OSFI Guideline E-23 Model Risk Management (2025) (required, Section 3 model lifecycle: data): Data used in models must be fit for purpose, traceable and controlled; expectations scale with model risk.
 
-Colorado AI Act (SB 24-205) (recommended, s. 6-1-1702(3) developer documentation on data): Developers must describe the data used to train the system and known limitations.
+Colorado ADMT Act (SB 26-189) (recommended, SB 26-189, developer disclosures): Developers must disclose the categories of personal data used in training. There is no data quality standard.
 
 ### Technical documentation and model cards
 
@@ -68,7 +68,7 @@ ISO/IEC 42001:2023 (required, Clause 7.5 and A.6.2.7 documentation): Maintain do
 
 OSFI Guideline E-23 Model Risk Management (2025) (required, Section 3 model development and documentation): Model documentation must allow an independent party to understand and replicate the model.
 
-Colorado AI Act (SB 24-205) (required, s. 6-1-1702(2) and (3)): Developers must give deployers documentation on intended use, data, performance, limitations and known risks of algorithmic discrimination.
+Colorado ADMT Act (SB 26-189) (required, SB 26-189, developer disclosures): Developers must document intended use, known harmful uses, risks and limitations, and notify deployers of material updates.
 
 ### Human oversight
 
@@ -80,7 +80,7 @@ ISO/IEC 42001:2023 (required, A.9.3 and B.9.3 responsible use, human oversight):
 
 OSFI Guideline E-23 Model Risk Management (2025) (recommended, Section 3 model use and ongoing management): Model users must understand model limits and have procedures for override when outputs are unreliable.
 
-Colorado AI Act (SB 24-205) (recommended, s. 6-1-1703(4) right to appeal to human review): Consumers may appeal an adverse consequential decision for human review where technically feasible.
+Colorado ADMT Act (SB 26-189) (required, SB 26-189, consumer rights): Consumers can ask for human review and reconsideration where commercially reasonable, by a trained person with authority to override. Developers must give deployers instructions for meaningful human oversight.
 
 ### Transparency to affected persons
 
@@ -92,7 +92,7 @@ ISO/IEC 42001:2023 (required, A.8 information for interested parties): Provide i
 
 OSFI Guideline E-23 Model Risk Management (2025) (recommended, Section 3 model use): Explainability expectations rise with model risk, but the guideline speaks to internal users rather than customers.
 
-Colorado AI Act (SB 24-205) (required, s. 6-1-1703(3) and (4), s. 6-1-1704): Deployers must notify consumers before a consequential decision, give reasons for adverse decisions and disclose interaction with AI.
+Colorado ADMT Act (SB 26-189) (required, SB 26-189, deployer notices): Deployers must give notice before covered ADMT is used in a consequential decision and a plain language explanation within 30 days of an adverse outcome.
 
 ### Bias and fairness testing
 
@@ -104,7 +104,7 @@ ISO/IEC 42001:2023 (recommended, A.5.4 and B.5.4 impact assessment on individual
 
 OSFI Guideline E-23 Model Risk Management (2025) (recommended, Section 3 validation and Annex on AI/ML): Validation should test for unintended bias where models affect customers; expectations align with conduct obligations.
 
-Colorado AI Act (SB 24-205) (required, s. 6-1-1703(2) impact assessment): Deployers must complete an impact assessment covering known or foreseeable risks of algorithmic discrimination.
+Colorado ADMT Act (SB 26-189): not addressed. The duty of care against algorithmic discrimination and the impact assessment in SB 24-205 were removed.
 
 ### Post deployment monitoring
 
@@ -116,7 +116,7 @@ ISO/IEC 42001:2023 (required, Clause 9.1 and A.6.2.6 operation and monitoring): 
 
 OSFI Guideline E-23 Model Risk Management (2025) (required, Section 3 model monitoring): Ongoing monitoring with thresholds and escalation, frequency set by model risk rating.
 
-Colorado AI Act (SB 24-205) (recommended, s. 6-1-1703(2)(c) annual review of impact assessment): Impact assessments must be reviewed at least annually and after substantial modification.
+Colorado ADMT Act (SB 26-189): not addressed. The annual review went with the impact assessment. No monitoring duty remains.
 
 ### Incident reporting
 
@@ -128,7 +128,7 @@ ISO/IEC 42001:2023 (recommended, Clause 10.2 and A.6.2.8 event logging): Treat A
 
 OSFI Guideline E-23 Model Risk Management (2025) (recommended, Section 4 governance and escalation): Escalate model failures internally; regulatory reporting flows through existing OSFI incident expectations.
 
-Colorado AI Act (SB 24-205) (required, s. 6-1-1702(5) and s. 6-1-1703(7)): Developers and deployers must notify the Attorney General within 90 days of discovering algorithmic discrimination.
+Colorado ADMT Act (SB 26-189): not addressed. The duty to notify the Attorney General of algorithmic discrimination was part of the repealed act and does not appear in summaries of the replacement.
 
 ### Third party and vendor management
 
@@ -140,7 +140,7 @@ ISO/IEC 42001:2023 (required, A.10 third party and customer relationships): Allo
 
 OSFI Guideline E-23 Model Risk Management (2025) (required, Section 3 and link to Guideline B-10): Vendor and open source models are in scope; institutions remain accountable for validation and monitoring.
 
-Colorado AI Act (SB 24-205) (required, s. 6-1-1702 developer duties to deployers): Developers must furnish deployers with the information needed for impact assessments.
+Colorado ADMT Act (SB 26-189) (required, SB 26-189, developer disclosures): Developers must furnish deployers with documentation and oversight instructions and tell them about material updates.
 
 ### Record keeping and logging
 
@@ -152,7 +152,7 @@ ISO/IEC 42001:2023 (required, Clause 7.5.3 and A.6.2.8): Control documented info
 
 OSFI Guideline E-23 Model Risk Management (2025) (required, Section 4 model inventory): Maintain an enterprise model inventory with status, rating and ownership.
 
-Colorado AI Act (SB 24-205) (required, s. 6-1-1703(2)(e) retention): Retain impact assessments and records for at least three years after final deployment.
+Colorado ADMT Act (SB 26-189) (required, SB 26-189, record retention): Developers and deployers keep records for at least three years.
 
 ### Accountability and governance roles
 
@@ -164,4 +164,4 @@ ISO/IEC 42001:2023 (required, Clause 5 leadership, A.3 internal organisation): T
 
 OSFI Guideline E-23 Model Risk Management (2025) (required, Section 4 governance framework): Senior management owns the model risk framework; independent review function; clear model owner, developer, validator roles.
 
-Colorado AI Act (SB 24-205) (required, s. 6-1-1703(1) risk management policy): Deployers must adopt a risk management policy and program; NIST AI RMF or ISO 42001 are named as reference frameworks.
+Colorado ADMT Act (SB 26-189): not addressed. The risk management policy and programme required by SB 24-205 were removed.
